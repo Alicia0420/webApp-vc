@@ -13,13 +13,17 @@ body {
 video, canvas {
   width: 100%;
   border-radius: 20px;
+  transform: scaleX(-1);
 }
 
 canvas {
   position: absolute;
   top: 0;
   left: 0;
+  transform: scaleX(-1);
 }
+
+
 
 .overlay-info {
   position: absolute;
